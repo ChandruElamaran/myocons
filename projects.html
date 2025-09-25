@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Durai Construction</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo!.png" style="width: 100px; height: auto;">
+                </div>
+                <div class="company-name">
+                    <h1>DURAI CONSTRUCTION</h1>
+                </div>
+                <nav class="nav">
+                    <div class="nav-toggle" id="navToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html" class="active">Projects</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="animate-on-scroll">Our Projects</h1>
+            <p class="animate-on-scroll">Showcasing our completed works and upcoming developments</p>
+        </div>
+    </section>
+
+    <!-- Project Filter -->
+    <section class="project-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+                <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+                <!--<button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- Completed Projects -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Completed Projects</h2>
+                <p>Successfully delivered projects that exceed client expectations</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll" data-category="completed commercial">
+                    <div class="project-image">
+                        <img src="images\proj 1.png" alt="Tech Corporate Tower">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Tech Corporate Tower</h3>
+                                <p>15-story commercial building</p>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Tech Corporate Tower</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</p>
+                        <p class="project-description">A modern 15-story corporate tower featuring state-of-the-art
+                            amenities and sustainable design elements.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Completed: 2024</span>
+                            <span><i class="fas fa-ruler"></i> 2,50,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="completed residential">
+                    <div class="project-image">
+                        <img src="images\proj 2.png" alt="Luxury Villa Estate">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Luxury Villa Estate</h3>
+                                <p>Premium residential complex</p>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Luxury Villa Estate</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</p>
+                        <p class="project-description">Exclusive gated community with 25 luxury villas featuring modern
+                            architecture and premium finishes.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Completed: 2023</span>
+                            <span><i class="fas fa-home"></i> 25 Villas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="completed commercial">
+                    <div class="project-image">
+                        <img src="images\proj9.png" alt="Shopping Complex">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Grand Shopping Complex</h3>
+                                <p>Multi-level retail center</p>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Grand Shopping Complex</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
+                        <p class="project-description">Three-level shopping complex with 150+ retail outlets, food
+                            court, and entertainment zone.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Completed: 2023</span>
+                            <span><i class="fas fa-store"></i> 150+ Stores</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="completed residential">
+                    <div class="project-image">
+                        <img src="images\c4.png"
+                            alt="Residential Apartments">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Green Valley Apartments</h3>
+                                <p>Eco-friendly residential complex</p>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Green Valley Apartments</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Pune, Maharashtra</p>
+                        <p class="project-description">Eco-friendly apartment complex with 200 units, solar panels, and
+                            rainwater harvesting.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Completed: 2024</span>
+                            <span><i class="fas fa-building"></i> 200 Units</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="completed commercial">
+                    <div class="project-image">
+                        <img src="images\c5.png"
+                            alt="Hospital Complex">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Metro Hospital Complex</h3>
+                                <p>Multi-specialty healthcare facility</p>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Metro Hospital Complex</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</p>
+                        <p class="project-description">State-of-the-art 500-bed multi-specialty hospital with advanced
+                            medical equipment and facilities.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Completed: 2022</span>
+                            <span><i class="fas fa-bed"></i> 500 Beds</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="completed residential">
+                    <div class="project-image">
+                        <img src="images\c3.png"
+                            alt="Townhouse Development">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Heritage Townhouses</h3>
+                                <p>Luxury townhouse community</p>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Heritage Townhouses</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Kochi, Kerala</p>
+                        <p class="project-description">Elegant townhouse development with 40 units featuring traditional
+                            architecture and modern amenities.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Completed: 2023</span>
+                            <span><i class="fas fa-home"></i> 40 Townhouses</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Projects -->
+    <section class="upcoming-projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Upcoming Projects</h2>
+                <p>Exciting new developments currently in progress</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll" data-category="upcoming commercial">
+                    <div class="project-image">
+                        <img src="images\contact.png" alt="Business Park">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Smart Business Park</h3>
+                                <p>Modern office complex</p>
+                                <span class="project-status upcoming">Upcoming</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Smart Business Park</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Gurgaon, Haryana</p>
+                        <p class="project-description">Intelligent office complex with AI-powered building systems and
+                            sustainable design.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Expected: 2026</span>
+                            <span><i class="fas fa-ruler"></i> 5,00,000 sq ft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="upcoming residential">
+                    <div class="project-image">
+                        <img src="images\up.png"
+                            alt="Residential Towers">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Skyline Residential Towers</h3>
+                                <p>High-rise apartment complex</p>
+                                <span class="project-status upcoming">Upcoming</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Skyline Residential Towers</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Noida, Uttar Pradesh</p>
+                        <p class="project-description">Twin towers with 40 floors each, featuring luxury apartments and
+                            world-class amenities.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Expected: 2025</span>
+                            <span><i class="fas fa-building"></i> 600 Units</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate-on-scroll" data-category="upcoming commercial">
+                    <div class="project-image">
+                        <img src="images\up1.png"
+                            alt="Hotel Resort">
+                        <div class="project-overlay">
+                            <div class="project-details">
+                                <h3>Luxury Beach Resort</h3>
+                                <p>5-star hospitality project</p>
+                                <span class="project-status upcoming">Upcoming</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Luxury Beach Resort</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Goa</p>
+                        <p class="project-description">Premium beachfront resort with 300 rooms, spa, and conference
+                            facilities.</p>
+                        <div class="project-specs">
+                            <span><i class="fas fa-calendar"></i> Expected: 2026</span>
+                            <span><i class="fas fa-bed"></i> 300 Rooms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 99427 36005</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Duraiconstructions2022@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Cheran ma Nagar,Coimbatore,TamilNadu</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <div class="hours-item">
+                        <span>Monday - Friday:</span>
+                        <span>8:00 AM - 6:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Saturday:</span>
+                        <span>9:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Sunday:</span>
+                        <span>Closed</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Durai Construction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="projects.js"></script>
+</body>
+
+</html>

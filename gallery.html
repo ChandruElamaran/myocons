@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Durai Construction</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo!.png" style="width: 100px; height: auto;">
+                </div>
+                <div class="company-name">
+                    <h1>DURAI CONSTRUCTION</h1>
+                </div>
+                <nav class="nav">
+                    <div class="nav-toggle" id="navToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="animate-on-scroll">Gallery</h1>
+            <p class="animate-on-scroll">Explore our portfolio of completed projects and construction excellence</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <!-- <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="construction">Construction</button>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Row 1 -->
+                <div class="gallery-item animate-on-scroll" data-category="commercial">
+                    <img src="images\c4.png" alt="Commercial Building Exterior">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Corporate Tower</h3>
+                            <p>Modern Commercial Building</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="residential">
+                    <img src="images\c5.png" alt="Luxury Villa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Luxury Villa</h3>
+                            <p>Premium Residential Project</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="interior">
+                    <img src="images\proj 1.png" alt="Modern Interior">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Modern Interior</h3>
+                            <p>Contemporary Design</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="construction">
+                    <img src="images\proj 2.png" alt="Construction Site">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Construction Process</h3>
+                            <p>Building in Progress</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="gallery-item animate-on-scroll" data-category="commercial">
+                    <img src="images\proj3.png" alt="Office Complex">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Business Park</h3>
+                            <p>Multi-tenant Office Complex</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="residential">
+                    <img src="images\proj4.png" alt="Residential Towers">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Residential Towers</h3>
+                            <p>High-rise Apartments</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="interior">
+                    <img src="images\proj7.png" alt="Kitchen Design">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Kitchen Design</h3>
+                            <p>Modern Kitchen Interior</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="construction">
+                    <img src="images\proj6.png" alt="Foundation Work">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Foundation Work</h3>
+                            <p>Structural Construction</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="gallery-item animate-on-scroll" data-category="commercial">
+                    <img src="images\proj8.png" alt="Shopping Mall">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Shopping Complex</h3>
+                            <p>Retail Development</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="residential">
+                    <img src="images\proj9.png" alt="Townhouse">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Townhouse Community</h3>
+                            <p>Family Housing Project</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="interior">
+                    <img src="images\up.png" alt="Living Room">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Living Space</h3>
+                            <p>Contemporary Interior</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="construction">
+                    <img src="images\up1.png" alt="Steel Framework">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Steel Framework</h3>
+                            <p>Structural Engineering</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <!-- Row 4 -->
+                <div class="gallery-item animate-on-scroll" data-category="commercial">
+                    <img src="images\c1.png" alt="Hospital Building">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Healthcare Facility</h3>
+                            <p>Medical Complex</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="residential">
+                    <img src="images\c2.png" alt="Garden Apartment">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Garden Apartments</h3>
+                            <p>Green Living Spaces</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="interior">
+                    <img src="images\c5.png" alt="Bedroom Design">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Bedroom Suite</h3>
+                            <p>Luxury Interior Design</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="construction">
+                    <img src="images\contact.png" alt="Concrete Work">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Concrete Construction</h3>
+                            <p>Foundation & Structure</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+
+                <div class="gallery-item animate-on-scroll" data-category="construction">
+                    <img src="images\home1.png" alt="Concrete Work">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Concrete Construction</h3>
+                            <p>Foundation & Structure</p>
+                        </div>
+                        <button class="gallery-expand"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 99427 36005</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Duraiconstructions2022@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Cheran ma Nagar, Coimbatore, TamilNadu</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <div class="hours-item">
+                        <span>Monday - Friday:</span>
+                        <span>8:00 AM - 6:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Saturday:</span>
+                        <span>9:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Sunday:</span>
+                        <span>Closed</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Durai Construction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+</body>
+
+</html>
